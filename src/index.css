@@ -22,7 +22,6 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* ---------- Page layout ---------- */
 
 .app {
   height: 100vh;
@@ -52,7 +51,6 @@ body {
   transition: color 2.6s ease 1s;
 }
 
-/* ---------- The photo area ---------- */
 
 .stage {
   position: relative;
@@ -75,7 +73,7 @@ body {
   text-transform: uppercase;
 }
 
-/* The frame is sized to fit the stage while keeping the photo's shape. */
+
 .frame {
   position: absolute;
   left: 50%;
@@ -119,7 +117,6 @@ body {
   user-select: none;
 }
 
-/* Color holds for a moment, then drains to black and white. */
 .photo--drain {
   animation: drain 2.6s cubic-bezier(0.45, 0.05, 0.35, 1) 0.55s both;
 }
@@ -133,7 +130,6 @@ body {
   }
 }
 
-/* A part of the photo that keeps its color (the scarf in 2021). */
 .photo--keep {
   z-index: 1;
 }
@@ -145,8 +141,6 @@ body {
   pointer-events: none;
   box-shadow: inset 0 0 140px rgba(0, 0, 0, 0.55);
 }
-
-/* ---------- Blood ---------- */
 
 .blood {
   position: absolute;
@@ -214,7 +208,6 @@ body {
   }
 }
 
-/* Soaks upward from the bottom edge. */
 .b-pool {
   transform-box: view-box;
   transform-origin: 0 var(--oy);
@@ -230,7 +223,6 @@ body {
   }
 }
 
-/* Stains and the final flood: see-through red multiplied onto the photo. */
 .blood--stain {
   z-index: 2;
   mix-blend-mode: multiply;
@@ -249,8 +241,6 @@ body {
     transform: translateY(0);
   }
 }
-
-/* ---------- Year, caption and button ---------- */
 
 .info {
   width: 100%;
@@ -305,8 +295,6 @@ body {
   gap: 0.4rem;
   flex-shrink: 0;
 }
-
-/* ---------- Buttons ---------- */
 
 .btn {
   font-family: var(--display);
@@ -375,8 +363,6 @@ body {
 .btn--ghost:hover {
   border-color: var(--ink);
 }
-
-/* ---------- Timeline ---------- */
 
 .timeline {
   position: relative;
@@ -449,8 +435,6 @@ body {
   border-color: var(--ink);
 }
 
-/* ---------- Footer ---------- */
-
 .footer {
   text-align: center;
   padding: 0.7rem 0 clamp(0.7rem, 2vh, 1.2rem);
@@ -471,8 +455,6 @@ body {
 .link:hover {
   color: var(--ink);
 }
-
-/* ---------- Ending ---------- */
 
 .ending {
   position: absolute;
@@ -562,7 +544,6 @@ body {
   flex-wrap: wrap;
 }
 
-/* ---------- Credits window ---------- */
 
 .credits {
   width: min(720px, 92vw);
@@ -621,7 +602,6 @@ body {
   font-size: 0.84rem !important;
 }
 
-/* ---------- Phones ---------- */
 
 @media (max-width: 640px) {
   .app {
@@ -656,8 +636,6 @@ body {
     text-align: left;
   }
 }
-
-/* ---------- People who turn off animations get the end state right away ---------- */
 
 @media (prefers-reduced-motion: reduce) {
   .photo--drain,

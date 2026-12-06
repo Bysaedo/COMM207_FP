@@ -6,14 +6,12 @@ import Credits from "./components/Credits";
 import { slides } from "./data/slides";
 import { slideDuration } from "./lib/blood";
 
-// Color of the word "Blood" in the title: it turns redder with every slide.
 const bloodWordColors = ["#ece6dc", "#dcaaa4", "#c96a63", "#b3302b", "#b0161a"];
 
 const reducedMotion =
   typeof window !== "undefined" &&
   window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
 
-// Loads every photo up front and reads its shape, so slides never jump or flash.
 function usePhotoRatios() {
   const [ratios, setRatios] = useState(null);
   useEffect(() => {
@@ -38,11 +36,10 @@ function usePhotoRatios() {
 
 export default function App() {
   const ratios = usePhotoRatios();
-  // Each visit to a slide gets its own key, so the animation replays every time.
   const visit = useRef(0);
   const [view, setView] = useState({ index: 0, key: "v0" });
-  const [leaving, setLeaving] = useState(null); // the slide fading out underneath
-  const [doneKey, setDoneKey] = useState(null); // the visit whose blood has finished growing
+  const [leaving, setLeaving] = useState(null);
+  const [doneKey, setDoneKey] = useState(null);
   const [ended, setEnded] = useState(false);
   const [creditsOpen, setCreditsOpen] = useState(false);
 
@@ -51,8 +48,6 @@ export default function App() {
   const isLast = index === slides.length - 1;
   const ready = doneKey === view.key;
 
-  // The button only appears after the color has drained and the blood has grown,
-  // so the viewer has to watch it happen.
   useEffect(() => {
     if (!ratios) return;
     const wait = reducedMotion
