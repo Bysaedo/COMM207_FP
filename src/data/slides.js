@@ -6,7 +6,7 @@ export const slides = [
     year: "1967",
     caption: "Kabul. Schoolgirls walk home from class.",
     src: photo("1967.jpg"),
-    alt: "Color photo of Kabul in the late 1960s. A group of smiling teenage schoolgirls in dark uniforms and white headscarves walk down a sunny street toward the camera, with a city bus and buildings behind them.",
+    alt: "Picture of Kabul (Afghanistan capital city) in 1967. It shows a group of happy female students walking free and by themselves around the city",
     drain: false,
     blood: null,
   },
@@ -15,7 +15,7 @@ export const slides = [
     year: "1989",
     caption: "Soviet tanks on the streets of Kabul.",
     src: photo("1989.jpg"),
-    alt: "Black-and-white photo of a Kabul street in 1989. Two women in full burqas walk in front of a Soviet tank with soldiers sitting on it, and a thin red drip runs down from the tank's gun barrel.",
+    alt: "Black and white picture of two Afghan women walking in front of a tank in the street, while a soldier looks at them.",
     drain: true,
     blood: {
       seed: 11,
@@ -40,7 +40,7 @@ export const slides = [
     year: "2003",
     caption: "Two years into the U.S. war, women wait outside a clinic.",
     src: photo("2003.jpg"),
-    alt: "Black-and-white photo from 2003 of women in burqas sitting in a row outside a health clinic, with a small girl holding a lollipop in front. Red stains spread up the bottom of their burqas.",
+    alt: "Picture of multiple Afghan women wearing the burqa holding a kid.",
     drain: true,
     blood: {
       seed: 23,
@@ -59,7 +59,7 @@ export const slides = [
     year: "2021",
     caption: "Kabul airport. The world leaves.",
     src: photo("2021.jpg"),
-    alt: "Black-and-white photo from August 2021 at Kabul airport. A mother sits against a concrete barrier holding her children and looks at the camera. Her scarf is the only color, red, and red splatters cover the ground around her.",
+    alt: "A woman is sitting on the ground at Kabul airport hoping to be evacuated. She is not wearing a burqa since the Taliban are not controlling the country at that time, but they are coming back.",
     drain: true,
     colorKeep: {
       mask: photo("2021-scarf.png"),
@@ -85,7 +85,7 @@ export const slides = [
     year: "Today",
     caption: "More than 100 decrees later, women are erased from public life.",
     src: photo("today.jpg"),
-    alt: "Photo almost completely covered in red. A group of women in full burqas stand close together, with their faces hidden behind mesh. In front, one woman's bare hand, with a ring and painted nails, rests on a white table. It's the only skin visible in the image.",
+    alt: "Group of Afghan women wearing burqas since the Talibans returned to control the country.",
     drain: true,
     clear: { x: 0.522, y: 0.9, rx: 0.1, ry: 0.11, soft: 0.55 },
     blood: {
@@ -110,7 +110,7 @@ export const credits = [
     title: "Afghan schoolgirls return home after attending school",
     rest: "[Photograph]. Radio Free Europe/Radio Liberty.",
     url: "https://www.rferl.org/a/kabul-glory-days-kabulis-history-afghanistan/31011399.html",
-    note: "Used under fair use for a nonprofit, educational project.",
+    note: "This image is used for nonprofit educational, teaching, or research purposes under Section 107 of the U.S. Copyright Act. All rights remain with the original copyright holder.",
   },
   {
     year: "1989",
@@ -119,7 +119,7 @@ export const credits = [
       "Afghan women wearing full body cover called a burqa walk past a Soviet T-62 tank guarding a street February 2, 1989 in Kabul, Afghanistan",
     rest: "[Photograph]. Alamy.",
     url: "https://www.alamy.com/stock-photo-afghan-women-wearing-full-body-cover-called-a-burqa-walk-past-a-soviet-51039417.html",
-    note: "Used under fair use for a nonprofit, educational project. Modified.",
+    note: "This image is used for nonprofit educational, teaching, or research purposes under Section 107 of the U.S. Copyright Act. All rights remain with the original copyright holder.",
   },
   {
     year: "2003",
@@ -127,7 +127,7 @@ export const credits = [
     title: "A group of women wearing burkas",
     rest: "[Photograph]. Wikimedia Commons.",
     url: "https://commons.wikimedia.org/wiki/File:Group_of_Women_Wearing_Burkas.jpg",
-    note: "Public domain (USAID). Modified.",
+    note: "In this case this image is a public domain since it comes from the U.S. Agency for International Development (USAID)",
   },
   {
     year: "2021",
@@ -135,7 +135,7 @@ export const credits = [
     title: "Afghanistan evacuation [Image 1 of 3]",
     rest: "[Photograph]. Defense Visual Information Distribution Service.",
     url: "https://www.dvidshub.net/image/6797449/afghanistan-evacuation",
-    note: "Public domain (U.S. Marine Corps). Modified.",
+    note: "In this case this image is a public domain since it comes from the U.S. Marine Corps",
   },
   {
     year: "Today",
@@ -143,7 +143,7 @@ export const credits = [
     title: "Women in blue burqas standing outdoors in Afghanistan",
     rest: "[Photograph]. Pexels.",
     url: "https://www.pexels.com/photo/women-in-blue-burqas-standing-outdoors-in-afghanistan-31093771/",
-    note: "Pexels License. Modified.",
+    note: "This image is from the website “pexel”. It is free to use and modify. ",
   },
 ];
 
